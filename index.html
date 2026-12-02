@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A beginner AWS lab covering IAM, EC2, and a public Apache web server.">
+  <title>AWS IAM &amp; EC2 | Emmanuel Kwabena Agyei</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell">
+      <p class="course">AWS Cloud &amp; DevOps Internship · Module 02</p>
+      <h1>AWS IAM<br><span>&amp; EC2</span></h1>
+      <p class="intro">A static website for a hands-on lab in AWS permissions, virtual servers, and network access.</p>
+      <p class="byline">Emmanuel Kwabena Agyei</p>
+    </div>
+  </header>
+  <main class="shell">
+    <h2>What the lab covers</h2>
+    <div class="topics">
+      <section>
+        <h3>Identity and access</h3>
+        <p>IAM users represent individual identities, groups organize users, and roles can be assumed to obtain temporary credentials. Policies define allowed or denied actions.</p>
+      </section>
+      <section>
+        <h3>Compute and hosting</h3>
+        <p>Amazon EC2 provides a virtual server. Amazon Linux 2023 runs the instance, and Apache serves the HTML and CSS files.</p>
+      </section>
+      <section>
+        <h3>Network access</h3>
+        <p>The security group permits HTTP for site visitors and limits SSH to the administrator’s IP address.</p>
+      </section>
+    </div>
+    <section class="flow">
+      <h2>How a request reaches the site</h2>
+      <ol>
+        <li>Visitor’s browser</li>
+        <li>EC2 security group · TCP 80</li>
+        <li>Apache on EC2</li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>

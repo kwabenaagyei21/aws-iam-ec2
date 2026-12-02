@@ -1,0 +1,70 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #192833;
+  background: #f6f6ef;
+  line-height: 1.6;
+}
+
+body { margin: 0; }
+
+.shell {
+  width: min(68rem, 100% - 3rem);
+  margin-inline: auto;
+}
+
+.masthead {
+  padding-block: clamp(2.75rem, 8vw, 6rem);
+  background: #142b37;
+  color: #f6f6ef;
+  border-bottom: 0.4rem solid #d68c49;
+}
+
+.course {
+  margin: 0 0 1.75rem;
+  color: #b8d0d8;
+  font-family: ui-monospace, monospace;
+}
+
+h1 {
+  font-size: clamp(3.6rem, 13vw, 8rem);
+  line-height: .9;
+  letter-spacing: -.07em;
+  margin: 0;
+}
+
+h1 span { color: #f9b97d; }
+
+.intro {
+  max-width: 38rem;
+  font-size: clamp(1.15rem, 2.5vw, 1.4rem);
+  margin-block: 1.75rem 0;
+}
+
+.byline { color: #b8d0d8; }
+
+main { padding-block: 2.5rem 4rem; }
+
+h2, h3 { line-height: 1.2; }
+
+.topics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+  gap: 1rem;
+}
+
+.topics section {
+  background: #fff;
+  border: 1px solid #d8dfdd;
+  border-top: .3rem solid #30746f;
+  padding: 1.15rem;
+}
+
+.topics h3, .topics p { margin-block: 0 .5rem; }
+
+.flow {
+  border-top: 1px solid #cbd4d0;
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+}
+
+.flow ol { padding-left: 1.5rem; }
